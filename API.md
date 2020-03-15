@@ -14,7 +14,7 @@
 - 할일 생성
   - url : `/todo/{userid}`
   - method : POST
-  - request : 사용자 id, 제목, 날짜, 반복유무, 반복기간, 완료유무, 내용
+  - request : 제목, 날짜, 반복유무, 반복기간, 완료유무, 내용
   - response : 
 - 할일 수정
   - url : `/todo/{userid}/{todoid}`
@@ -36,7 +36,7 @@
 - 회고 작성
   - url : `/review/{userid}`
   - method : POST
-  - request : 사용자 id, 날짜, 회고 내용, 이모티콘
+  - request : 날짜, 회고 내용, 이모티콘
   - response : 
 - 회고 수정
   - url : `/review/{userid}/{reviewid}`
