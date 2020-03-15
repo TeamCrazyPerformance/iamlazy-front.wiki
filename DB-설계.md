@@ -1,1 +1,1 @@
-![alt text](iamlazyERD_20200315_53_28.png "Title")
+![alt text](iamlazyERD_20200315_53_28.png)
