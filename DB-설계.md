@@ -1,1 +1,1 @@
-![](file:///C:/Users/JinYoung/Downloads/iamlazyERD_20200315_53_28.png)
+![alt text](iamlazyERD_20200315_53_28.png "Title")
