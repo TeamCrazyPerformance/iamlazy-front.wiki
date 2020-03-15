@@ -45,11 +45,6 @@
   - response : 
 
 ## 통계
-- 단위기간 통계 보기
-  - url : `/statistic?unit=`
-  - method : GET
-  - request : 
-  - response : 통계 데이터
 - 특정 날짜기간 통계 보기
   - url : `/statistic?from=&to=`
   - method : GET
