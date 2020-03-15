@@ -1,1 +1,1 @@
-![alt text](C:\Users\JinYoung\Downloads\iamlazyERD_20200315_53_28.png)
+![alt text](C:/Users/JinYoung/Downloads/iamlazyERD_20200315_53_28.png)
