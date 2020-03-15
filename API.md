@@ -46,12 +46,12 @@
 
 ## 통계
 - 단위기간 통계 보기
-  - url : `/statistic`
+  - url : `/statistic?unit=`
   - method : GET
   - request : 단위기간
   - response : 통계 데이터
 - 특정 날짜기간 통계 보기
-  - url : `/statistic`
+  - url : `/statistic?from=&to=`
   - method : GET
   - request : 특정 날짜기간
   - response : 통계 데이터
