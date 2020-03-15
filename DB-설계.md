@@ -1,1 +1,1 @@
-![alt text](C:/Users/JinYoung/Downloads/iamlazyERD_20200315_53_28.png)
+![db](https://aquerytool.com/aquerymain/index/?rurl=71850022-9011-4620-a469-d01611ca222a)
