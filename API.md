@@ -51,19 +51,19 @@
 
 ## 통계
 - 특정 날짜기간 통계 보기
-  - url : `/statistic/{userid}?from=&to=`
+  - url : `/statistic?from=&to=`
   - method : GET
   - request : 
   - response : 통계 데이터
 
 ## 설정
 - 사용자 설정값 보기
-  - url : `/setting/{userid}`
+  - url : `/setting`
   - method : GET
   - request : 
   - response : 사용자 설정값
 - 사용자 설정값 수정
-  - url : `/setting/{userid}`
+  - url : `/setting`
   - method : PUT
   - request : 수정한 설정값
   - response : 
