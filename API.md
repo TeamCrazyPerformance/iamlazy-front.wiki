@@ -33,7 +33,7 @@
 }
 ```
 - 할일 생성
-  - url : `/todos/write`
+  - url : `/todos?date=`
   - method : POST
   - request : 
 ```
