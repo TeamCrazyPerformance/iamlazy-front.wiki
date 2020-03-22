@@ -1,1 +1,1 @@
-[file:///C:/Users/JinYoung/Desktop/erd.png](file:///C:/Users/JinYoung/Desktop/erd.png)
+![a](file:///C:/Users/JinYoung/Desktop/erd.png)
