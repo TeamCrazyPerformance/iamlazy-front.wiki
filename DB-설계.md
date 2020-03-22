@@ -1,1 +1,1 @@
-![db](./Desktop/iamlazyERD_20200315_53_28.png)
+[file:///C:/Users/JinYoung/Desktop/erd.png](file:///C:/Users/JinYoung/Desktop/erd.png)
