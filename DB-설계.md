@@ -1,1 +1,1 @@
-![a](file:///C:/Users/JinYoung/Desktop/erd.png)
+![erd](https://user-images.githubusercontent.com/28296417/77250564-31814c80-6c8c-11ea-97a7-a52e57d1f211.png)
