@@ -6,7 +6,6 @@
 - 특정날짜의 할일들 보기
   - url : `/todos?date=`
   - method : GET
-  - request : 
   - response : 
 ```
 {
@@ -31,11 +30,9 @@
   finish : Number,
 }
 ```
-  - response : 
 - 할일 보기
   - url : `/todos/{todoid}`
   - method : GET
-  - request : 
   - response : 
 ```
 {
@@ -69,17 +66,14 @@
   finish : Number,
 }
 ```
-  - response : 
 - 할일 삭제
   - url : `/todos/{todoid}`
   - method : DELETE
-  - request : 
-  - response : 
+
 ## 회고
 - 회고 보기
   - url : `/reviews?date=`
   - method : GET
-  - request : 
   - response : 
 ```
 {
@@ -108,7 +102,6 @@
   emoticon : Number,
 }
 ```
-  - response : 
 
 ## 통계
 - 특정 날짜기간 통계 보기
@@ -121,7 +114,6 @@
 - 사용자 설정값 보기
   - url : `/setting`
   - method : GET
-  - request : 
   - response : 
 ```
 {
@@ -141,4 +133,3 @@
   failYN : Number,
 }
 ```
-  - response : 
