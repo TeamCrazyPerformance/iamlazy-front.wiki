@@ -13,6 +13,25 @@
   todoIds: [ Number ],
 }
 ```
+- 특정날짜의 할일 추가
+  - url : `/todos?date=`
+  - method : POST
+  - request : 
+```
+{
+  todoTitle : String,
+  todoContent : String,
+  todoDate : Date,
+  repeatableYN : Number,
+  repeatUnit : Number,
+  startDate : Date,
+  endDate : Date,
+  weekDay : String,
+  monthDay : Number,
+  finish : Number,
+}
+```
+  - response : 
 - 할일 보기
   - url : `/todos/{todoid}`
   - method : GET
@@ -32,25 +51,6 @@
   finish : Number,
 }
 ```
-- 할일 생성
-  - url : `/todos?date=`
-  - method : POST
-  - request : 
-```
-{
-  todoTitle : String,
-  todoContent : String,
-  todoDate : Date,
-  repeatableYN : Number,
-  repeatUnit : Number,
-  startDate : Date,
-  endDate : Date,
-  weekDay : String,
-  monthDay : Number,
-  finish : Number,
-}
-```
-  - response : 
 - 할일 수정
   - url : `/todos/{todoid}`
   - method : PUT
@@ -75,7 +75,6 @@
   - method : DELETE
   - request : 
   - response : 
-
 ## 회고
 - 회고 보기
   - url : `/reviews?date=`
