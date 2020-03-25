@@ -4,7 +4,7 @@
 
 ## 할일
 - 특정날짜의 할일들 보기
-  - url : `/todos?date=`
+  - url : `/todos?date=yyyymmdd`
   - method : GET
   - response : 
 ```
@@ -13,21 +13,24 @@
 }
 ```
 - 특정날짜의 할일 추가
-  - url : `/todos?date=`
+  - url : `/todos`
   - method : POST
   - request : 
 ```
 {
-  todoTitle : String,
-  todoContent : String,
-  todoDate : Date,
-  repeatableYN : Number,
-  repeatUnit : Number,
-  startDate : Date,
-  endDate : Date,
-  weekDay : String,
-  monthDay : Number,
-  finish : Number,
+  date : Date(yyyymmdd),
+  data : {
+     todoTitle : String,
+     todoContent : String,
+     todoDate : Date,
+     repeatableYN : Number,
+     repeatUnit : Number,
+     startDate : Date,
+     endDate : Date,
+     weekDay : String,
+     monthDay : Number,
+     finish : Number,
+  }
 }
 ```
 - 할일 보기
