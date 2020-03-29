@@ -1,6 +1,18 @@
 ## 로그인
 - 로그인
-  - Oauth 사용
+  - Oauth 사용   
+
+|                | Detail                        |ETC                          |
+|----------------|-------------------------------|-----------------------------|
+|URL|/user/login            | Query Parameter type exist             | 
+|METHOD          |GET            |            |
+|Query Parameter          |type = [kakao\|default]| required = false, only kakao supported |
+
+  - response
+  ```json
+    {"id":"39392932","properties":{"nickname":"nickname"},"kakao_account":{"profile_needs_agreement":false}}
+  ```
+
 
 ## 할일
 - 특정날짜의 할일들 보기
