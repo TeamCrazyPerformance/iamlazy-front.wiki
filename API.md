@@ -10,8 +10,17 @@
 
   - response
   ```json
-    
-{"id":"39392932","properties":{"nickname":"nickname"},"kakao_account":{"profile_needs_agreement":false}}
+{
+  "id":"39392932",
+  "properties":
+    {
+      "nickname":"nickname"
+    },
+  "kakao_account":
+    {
+      "profile_needs_agreement":false
+    }
+}
   ```
 
 
