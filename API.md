@@ -129,7 +129,6 @@
   - response : 
 ```
 {
-  reviewDate: Date,
   reviewContent : String,
   emoticon : Number,
 }
@@ -140,7 +139,6 @@
   - request :
 ```
 {
-  reviewDate: Date,
   reviewContent : String,
   emoticon : Number,
 }
@@ -152,7 +150,6 @@
   - request : 
 ```
 {
-  reviewDate: Date,
   reviewContent : String,
   emoticon : Number,
 }
