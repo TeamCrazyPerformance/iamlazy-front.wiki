@@ -31,7 +31,34 @@
   - response : 
 ```
 {
-  todoIds: [ Number ],
+  [
+   {
+     todoId: Number,
+     todoTitle : String,
+     todoContent : String,
+     todoDate : Date,
+     repeatableYN : Boolean,
+     repeatUnit : Number,
+     startDate : Date,
+     endDate : Date,
+     weekDay : String,
+     monthDay : Number,
+     finish : Boolean,
+    },
+   {
+     todoId: Number,
+     todoTitle : String,
+     todoContent : String,
+     todoDate : Date,
+     repeatableYN : Boolean,
+     repeatUnit : Number,
+     startDate : Date,
+     endDate : Date,
+     weekDay : String,
+     monthDay : Number,
+     finish : Boolean,
+    }
+  ]
 }
 ```
 - 특정날짜의 할일 추가
@@ -40,37 +67,36 @@
   - request : 
 ```
 {
-  date : Date(yyyymmdd),
-  data : {
-     todoTitle : String,
-     todoContent : String,
-     todoDate : Date,
-     repeatableYN : Number,
-     repeatUnit : Number,
-     startDate : Date,
-     endDate : Date,
-     weekDay : String,
-     monthDay : Number,
-     finish : Number,
-  }
-}
-```
-- 할일 보기
-  - url : `/todos/{todoid}`
-  - method : GET
-  - response : 
-```
-{
   todoTitle : String,
   todoContent : String,
   todoDate : Date,
-  repeatableYN : Number,
+  repeatableYN : Boolean,
   repeatUnit : Number,
   startDate : Date,
   endDate : Date,
   weekDay : String,
   monthDay : Number,
-  finish : Number,
+  finish : Boolean,
+  }
+}
+```
+- 할일 보기
+  - url : `/todos/{todoId}`
+  - method : GET
+  - response : 
+```
+{
+  todoId: Number,
+  todoTitle : String,
+  todoContent : String,
+  todoDate : Date,
+  repeatableYN : Boolean,
+  repeatUnit : Number,
+  startDate : Date,
+  endDate : Date,
+  weekDay : String,
+  monthDay : Number,
+  finish : Boolean,
 }
 ```
 - 할일 수정
@@ -79,16 +105,17 @@
   - request : 
 ```
 {
+  todoId: Number,
   todoTitle : String,
   todoContent : String,
   todoDate : Date,
-  repeatableYN : Number,
+  repeatableYN : Boolean,
   repeatUnit : Number,
   startDate : Date,
   endDate : Date,
   weekDay : String,
   monthDay : Number,
-  finish : Number,
+  finish : Boolean,
 }
 ```
 - 할일 삭제
@@ -102,6 +129,7 @@
   - response : 
 ```
 {
+  reviewDate: Date,
   reviewContent : String,
   emoticon : Number,
 }
@@ -112,6 +140,7 @@
   - request :
 ```
 {
+  reviewDate: Date,
   reviewContent : String,
   emoticon : Number,
 }
@@ -123,6 +152,7 @@
   - request : 
 ```
 {
+  reviewDate: Date,
   reviewContent : String,
   emoticon : Number,
 }
@@ -142,9 +172,9 @@
   - response : 
 ```
 {
-  stasYN : Number,
-  achiveYN : Number,
-  failYN : Number,
+  isGetStatistics : Boolean,
+  isGetAchivement: Boolean,
+  isGetFailure : Boolean,
 }
 ```
 - 사용자 설정값 수정
@@ -153,8 +183,8 @@
   - request : 
 ```
 {
-  stasYN : Number,
-  achiveYN : Number,
-  failYN : Number,
+  isGetStatistics : Boolean,
+  isGetAchivement: Boolean,
+  isGetFailure : Boolean,
 }
 ```
