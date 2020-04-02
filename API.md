@@ -33,7 +33,8 @@
 {
   [
    {
-     todoId: Number,
+     userId: Number,
+     todoIdx: Number,
      todoTitle : String,
      todoContent : String,
      todoDate : Date,
@@ -46,7 +47,8 @@
      finish : Boolean,
     },
    {
-     todoId: Number,
+     userId: Number,
+     todoIdx: Number,
      todoTitle : String,
      todoContent : String,
      todoDate : Date,
@@ -67,6 +69,8 @@
   - request : 
 ```
 {
+  userId: Number,
+  todoIdx: Number,
   todoTitle : String,
   todoContent : String,
   todoDate : Date,
@@ -86,7 +90,8 @@
   - response : 
 ```
 {
-  todoId: Number,
+  userId: Number,
+  todoIdx: Number,
   todoTitle : String,
   todoContent : String,
   todoDate : Date,
@@ -105,7 +110,8 @@
   - request : 
 ```
 {
-  todoId: Number,
+  userId: Number,
+  todoIdx: Number,
   todoTitle : String,
   todoContent : String,
   todoDate : Date,
@@ -124,32 +130,35 @@
 
 ## 회고
 - 회고 보기
-  - url : `/reviews?date=`
+  - url : `/reviews?date=yyyy-MM-dd`
   - method : GET
   - response : 
 ```
 {
+  userId: Number,
   reviewContent : String,
   emoticon : Number,
 }
 ```
 - 회고 작성
-  - url : `/reviews?date=`
+  - url : `/reviews?date=yyyy-MM-dd`
   - method : POST
   - request :
 ```
 {
+  userId: Number,
   reviewContent : String,
   emoticon : Number,
 }
 ```
   - response : 
 - 회고 수정
-  - url : `/reviews?date=`
+  - url : `/reviews?date=yyyy-MM-dd`
   - method : PUT
   - request : 
 ```
 {
+  userId: Number,
   reviewContent : String,
   emoticon : Number,
 }
