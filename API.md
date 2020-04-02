@@ -178,9 +178,9 @@
   - response : 
 ```
 {
-  isGetStatistics : Boolean,
-  isGetAchivement: Boolean,
-  isGetFailure : Boolean,
+  statisticsYN: Boolean,
+  achivementYN: Boolean,
+  failureYN: Boolean,
 }
 ```
 - 사용자 설정값 수정
@@ -189,8 +189,8 @@
   - request : 
 ```
 {
-  isGetStatistics : Boolean,
-  isGetAchivement: Boolean,
-  isGetFailure : Boolean,
+  statisticsYN: Boolean,
+  achivementYN: Boolean,
+  failureYN: Boolean,
 }
 ```
