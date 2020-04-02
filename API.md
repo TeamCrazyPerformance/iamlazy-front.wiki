@@ -151,7 +151,6 @@
   emoticon : Number,
 }
 ```
-  - response : 
 - 회고 수정
   - url : `/reviews?date=yyyy-MM-dd`
   - method : PUT
