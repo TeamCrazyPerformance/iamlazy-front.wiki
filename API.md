@@ -26,7 +26,7 @@
 
 ## 할일
 - 특정날짜의 할일들 보기
-  - url : `/todos?date=yyyymmdd`
+  - url : `/todos?date=yyyy-MM-dd`
   - method : GET
   - response : 
 ```
