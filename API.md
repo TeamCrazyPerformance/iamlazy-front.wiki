@@ -136,6 +136,7 @@
 ```
 {
   userId: Number,
+  reviewDate: String,
   reviewContent : String,
   emoticon : Number,
 }
@@ -147,6 +148,7 @@
 ```
 {
   userId: Number,
+  reviewDate: String,
   reviewContent : String,
   emoticon : Number,
 }
@@ -158,6 +160,7 @@
 ```
 {
   userId: Number,
+  reviewDate: String,
   reviewContent : String,
   emoticon : Number,
 }
