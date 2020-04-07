@@ -35,53 +35,52 @@
    {
      userId: Number,
      todoIdx: Number,
-     todoTitle : String,
-     todoContent : String,
-     todoDate : Date,
-     repeatableYN : Boolean,
-     repeatUnit : Number,
-     startDate : Date,
-     endDate : Date,
-     weekDay : String,
-     monthDay : Number,
-     finish : Boolean,
+     todoTitle: String,
+     todoContent: String,
+     todoDate: Date,
+     repeatableYN: Boolean,
+     repeatUnit: Number,
+     startDate: Date,
+     endDate: Date,
+     weekDay: String,
+     monthDay: Number,
+     finish: Boolean,
     },
    {
      userId: Number,
      todoIdx: Number,
-     todoTitle : String,
-     todoContent : String,
-     todoDate : Date,
-     repeatableYN : Boolean,
-     repeatUnit : Number,
-     startDate : Date,
-     endDate : Date,
-     weekDay : String,
-     monthDay : Number,
-     finish : Boolean,
+     todoTitle: String,
+     todoContent: String,
+     todoDate: Date,
+     repeatableYN: Boolean,
+     repeatUnit: Number,
+     startDate: Date,
+     endDate: Date,
+     weekDay: String,
+     monthDay: Number,
+     finish: Boolean,
     }
   ]
 }
 ```
 - 특정날짜의 할일 추가
-  - url : `/todos`
+  - url : `/todos?date=yyyy-MM-dd`
   - method : POST
   - request : 
 ```
 {
   userId: Number,
   todoIdx: Number,
-  todoTitle : String,
-  todoContent : String,
-  todoDate : Date,
-  repeatableYN : Boolean,
-  repeatUnit : Number,
-  startDate : Date,
-  endDate : Date,
-  weekDay : String,
-  monthDay : Number,
-  finish : Boolean,
-  }
+  todoTitle: String,
+  todoContent: String,
+  todoDate: Date,
+  repeatableYN: Boolean,
+  repeatUnit: Number,
+  startDate: Date,
+  endDate: Date,
+  weekDay: String,
+  monthDay: Number,
+  finish: Boolean,
 }
 ```
 - 할일 보기
@@ -92,16 +91,16 @@
 {
   userId: Number,
   todoIdx: Number,
-  todoTitle : String,
-  todoContent : String,
-  todoDate : Date,
-  repeatableYN : Boolean,
-  repeatUnit : Number,
-  startDate : Date,
-  endDate : Date,
-  weekDay : String,
-  monthDay : Number,
-  finish : Boolean,
+  todoTitle: String,
+  todoContent: String,
+  todoDate: Date,
+  repeatableYN: Boolean,
+  repeatUnit: Number,
+  startDate: Date,
+  endDate: Date,
+  weekDay: String,
+  monthDay: Number,
+  finish: Boolean,
 }
 ```
 - 할일 수정
@@ -112,16 +111,16 @@
 {
   userId: Number,
   todoIdx: Number,
-  todoTitle : String,
-  todoContent : String,
-  todoDate : Date,
-  repeatableYN : Boolean,
-  repeatUnit : Number,
-  startDate : Date,
-  endDate : Date,
-  weekDay : String,
-  monthDay : Number,
-  finish : Boolean,
+  todoTitle: String,
+  todoContent: String,
+  todoDate: Date,
+  repeatableYN: Boolean,
+  repeatUnit: Number,
+  startDate: Date,
+  endDate: Date,
+  weekDay: String,
+  monthDay: Number,
+  finish: Boolean,
 }
 ```
 - 할일 삭제
@@ -137,8 +136,8 @@
 {
   userId: Number,
   reviewDate: String,
-  reviewContent : String,
-  emoticon : Number,
+  reviewContent: String,
+  emoticon: Number,
 }
 ```
 - 회고 작성
@@ -149,8 +148,8 @@
 {
   userId: Number,
   reviewDate: String,
-  reviewContent : String,
-  emoticon : Number,
+  reviewContent: String,
+  emoticon: Number,
 }
 ```
 - 회고 수정
@@ -161,8 +160,8 @@
 {
   userId: Number,
   reviewDate: String,
-  reviewContent : String,
-  emoticon : Number,
+  reviewContent: String,
+  emoticon: Number,
 }
 ```
 
@@ -180,6 +179,7 @@
   - response : 
 ```
 {
+  userId: Number,
   statisticsYN: Boolean,
   achivementYN: Boolean,
   failureYN: Boolean,
@@ -191,6 +191,7 @@
   - request : 
 ```
 {
+  userId: Number,
   statisticsYN: Boolean,
   achivementYN: Boolean,
   failureYN: Boolean,
