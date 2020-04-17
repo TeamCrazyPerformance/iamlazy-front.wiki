@@ -38,12 +38,12 @@
      todoTitle: String,
      todoContent: String,
      todoDate: Date,
-     repeatableYN: Boolean,
-     repeatUnit: Number,
-     startDate: Date,
-     endDate: Date,
-     weekDay: String,
-     monthDay: Number,
+     repeatableYN: Boolean,  //반복여부를 설정합니다.
+     repeatUnit: Number,  //반복시 1,7,30의 값을 받습니다. 1은 매일반복 7은 매주반복 30은 매달반복입니다
+     startDate: Date,  //매일반복의 경우 startDate를 설정합니다.
+     endDate: Date,  //매일반복의 경우 endDate를 설정합니다.
+     weekDay: String,  //매주반복의 경우 반복할 요일을 '월'와 같은 문자열로 설정합니다.
+     monthDay: Number,  //매달반복의 경우 반복할 일을 숫자로 설정합니다.
      finish: Boolean,
     },
    {
