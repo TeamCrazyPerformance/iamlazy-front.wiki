@@ -4,24 +4,15 @@
 
 |                | Detail                        |ETC                          |
 |----------------|-------------------------------|-----------------------------|
-|URL|/user/login            | Query Parameter type exist             | 
+|URL|/oauth2/callback/{registrationId}'            | registrationId = kakao (only support)             | 
 |METHOD          |GET            |            |
-|Query Parameter          |type = [kakao\|default]| required = false, only kakao supported |
+|Query Parameter          |redirect_uri | required = false, only authenticated url is allowed |
 
   - response
   ```json
-{
-  "id":"39392932",
-  "properties":
-    {
-      "nickname":"nickname"
-    },
-  "kakao_account":
-    {
-      "profile_needs_agreement":false
-    }
-}
+302, redirected : location(query parameter of jwtToken)
   ```
+
 
 
 ## 할일
