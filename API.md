@@ -17,47 +17,37 @@
 
 ## 할일
 - 특정날짜의 할일들 보기
-  - url : `/todos?date=yyyy-MM-dd`
-  - method : GET
+  - |                | Detail                        |ETC                          |
+|----------------|-------------------------------|-----------------------------|
+|URL|/todos'            |               | 
+|METHOD          |GET            |            |
+|Query Parameter          |date | required = false, yyyy-MM-dd format, default=today |
+
   - response : 
-```
-{
-  [
-   {
-     userId: Number,
-     todoIdx: Number,
-     todoTitle: String,
-     todoContent: String,
-     todoDate: Date,
-     repeatableYN: Boolean,  //반복여부를 설정합니다.
-     repeatUnit: Number,  //반복시 1,7,30의 값을 받습니다. 1은 매일반복 7은 매주반복 30은 매달반복입니다
-     startDate: Date,  //매일반복의 경우 startDate를 설정합니다.
-     endDate: Date,  //매일반복의 경우 endDate를 설정합니다.
-     weekDay: String,  //매주반복의 경우 반복할 요일을 '월'와 같은 문자열로 설정합니다.
-     monthDay: Number,  //매달반복의 경우 반복할 일을 숫자로 설정합니다.
-     finish: Boolean,
-    },
-   {
-     userId: Number,
-     todoIdx: Number,
-     todoTitle: String,
-     todoContent: String,
-     todoDate: Date,
-     repeatableYN: Boolean,
-     repeatUnit: Number,
-     startDate: Date,
-     endDate: Date,
-     weekDay: String,
-     monthDay: Number,
-     finish: Boolean,
-    }
-  ]
-}
+```json
+[
+  {
+    "endDate": "2020-04-20T16:48:08.523Z",
+    "finish": true,
+    "monthDay": 0,
+    "repeatUnit": 0,
+    "repeatableYN": true,
+    "startDate": "2020-04-20T16:48:08.523Z",
+    "todoContent": "string",
+    "todoDate": "2020-04-20T16:48:08.523Z",
+    "todoIdx": 0,
+    "todoTitle": "string",
+    "userId": 0,
+    "weekDay": "string"
+  }
+]
 ```
 - 특정날짜의 할일 추가
-  - url : `/todos?date=yyyy-MM-dd`
-  - method : POST
-  - request : 
+  - |                | Detail                        |ETC                          |
+|----------------|-------------------------------|-----------------------------|
+|URL|/todos'            |               | 
+|METHOD          |POST            |            |
+|Body          | | required = true |
 ```
 {
   userId: Number,
