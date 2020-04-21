@@ -64,11 +64,11 @@
 }
 ```
   - response : 
-'''
+```
 {
     todoIdx: number,
 }
-'''
+```
 - 할일 보기
   - url : `/todos/{todoId}`
   - method : GET
