@@ -17,9 +17,10 @@
 
 ## 할일
 - 특정날짜의 할일들 보기
-  - |                | Detail                        |ETC                          |
+
+|                | Detail                        |ETC                          |
 |----------------|-------------------------------|-----------------------------|
-|URL|/todos'            |               | 
+|URL|/todos'            |               |     
 |METHOD          |GET            |            |
 |Query Parameter          |date | required = false, yyyy-MM-dd format, default=today |
 
@@ -27,81 +28,80 @@
 ```json
 [
   {
-    "endDate": "2020-04-20T16:48:08.523Z",
-    "finish": true,
-    "monthDay": 0,
-    "repeatUnit": 0,
-    "repeatableYN": true,
-    "startDate": "2020-04-20T16:48:08.523Z",
-    "todoContent": "string",
-    "todoDate": "2020-04-20T16:48:08.523Z",
-    "todoIdx": 0,
-    "todoTitle": "string",
-    "userId": 0,
-    "weekDay": "string"
+    "endDate": String, //yyyy-mm-dd 형식의 문자열, 매일 반복이 아니면 null
+    "finish": boolean,
+    "monthDay": number,  //1~31 범위의 정수, 매월 반복이 아니면 null
+    "repeatUnit": number,  //반복없음 0, 매일반복 1, 매주반복 7, 매월반복 30
+    "startDate": string, //yyyy-mm-dd 형식의 문자열, 매일 반복이 아니면 null
+    "todoContent": string,
+    "todoDate": string, //yyyy-mm-dd 형식의 문자열
+    "todoIdx": number,
+    "todoTitle": string,
+    "weekDay": number, //1~31 범위의 정수, 매월 반복이 아니면 null
   }
 ]
 ```
 - 특정날짜의 할일 추가
 |                | Detail                        |ETC                          |
 |----------------|-------------------------------|-----------------------------|
-|URL|/todos'            |               | 
+|URL|/todos'            |               |      |
 |METHOD          |POST            |            |
 |Body          | | required = true |
-```
+  - request : 
+```json
 {
-  userId: Number,
-  todoIdx: Number,
-  todoTitle: String,
-  todoContent: String,
-  todoDate: Date,
-  repeatableYN: Boolean,
-  repeatUnit: Number,
-  startDate: Date,
-  endDate: Date,
-  weekDay: String,
-  monthDay: Number,
-  finish: Boolean,
+    "endDate": String, //yyyy-mm-dd 형식의 문자열, 매일 반복이 아니면 null
+    "finish": boolean,
+    "monthDay": number,  //1~31 범위의 정수, 매월 반복이 아니면 null
+    "repeatUnit": number,  //반복없음 0, 매일반복 1, 매주반복 7, 매월반복 30
+    "startDate": string, //yyyy-mm-dd 형식의 문자열, 매일 반복이 아니면 null
+    "todoContent": string,
+    "todoDate": string, //yyyy-mm-dd 형식의 문자열
+    "todoIdx": number,
+    "todoTitle": string,
+    "weekDay": number, //1~31 범위의 정수, 매월 반복이 아니면 null
 }
 ```
+  - response : 
+'''json
+{
+    todoIdx: number,
+}
+'''
 - 할일 보기
   - url : `/todos/{todoId}`
   - method : GET
   - response : 
-```
+```json
 {
-  userId: Number,
-  todoIdx: Number,
-  todoTitle: String,
-  todoContent: String,
-  todoDate: Date,
-  repeatableYN: Boolean,
-  repeatUnit: Number,
-  startDate: Date,
-  endDate: Date,
-  weekDay: String,
-  monthDay: Number,
-  finish: Boolean,
+    "endDate": String, //yyyy-mm-dd 형식의 문자열, 매일 반복이 아니면 null
+    "finish": boolean,
+    "monthDay": number,  //1~31 범위의 정수, 매월 반복이 아니면 null
+    "repeatUnit": number,  //반복없음 0, 매일반복 1, 매주반복 7, 매월반복 30
+    "startDate": string, //yyyy-mm-dd 형식의 문자열, 매일 반복이 아니면 null
+    "todoContent": string,
+    "todoDate": string, //yyyy-mm-dd 형식의 문자열
+    "todoIdx": number,
+    "todoTitle": string,
+    "weekDay": number, //1~31 범위의 정수, 매월 반복이 아니면 null
 }
 ```
 - 할일 수정
   - url : `/todos/{todoid}`
   - method : PUT
   - request : 
-```
+```json
 {
-  userId: Number,
-  todoIdx: Number,
-  todoTitle: String,
-  todoContent: String,
-  todoDate: Date,
-  repeatableYN: Boolean,
-  repeatUnit: Number,
-  startDate: Date,
-  endDate: Date,
-  weekDay: String,
-  monthDay: Number,
-  finish: Boolean,
+    "endDate": String, //yyyy-mm-dd 형식의 문자열, 매일 반복이 아니면 null
+    "finish": boolean,
+    "monthDay": number,  //1~31 범위의 정수, 매월 반복이 아니면 null
+    "repeatUnit": number,  //반복없음 0, 매일반복 1, 매주반복 7, 매월반복 30
+    "startDate": string, //yyyy-mm-dd 형식의 문자열, 매일 반복이 아니면 null
+    "todoContent": string,
+    "todoDate": string, //yyyy-mm-dd 형식의 문자열
+    "todoIdx": number,
+    "todoTitle": string,
+    "weekDay": number, //1~31 범위의 정수, 매월 반복이 아니면 null
 }
 ```
 - 할일 삭제
