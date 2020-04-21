@@ -25,7 +25,7 @@
 |Query Parameter          |date | required = false, yyyy-MM-dd format, default=today |
 
   - response : 
-```json
+```
 [
   {
     "endDate": String, //yyyy-mm-dd 형식의 문자열, 매일 반복이 아니면 null
@@ -48,7 +48,7 @@
 |METHOD          |POST            |            |
 |Body          | | required = true |
   - request : 
-```json
+```
 {
     "endDate": String, //yyyy-mm-dd 형식의 문자열, 매일 반복이 아니면 null
     "finish": boolean,
@@ -63,7 +63,7 @@
 }
 ```
   - response : 
-'''json
+'''
 {
     todoIdx: number,
 }
@@ -72,7 +72,7 @@
   - url : `/todos/{todoId}`
   - method : GET
   - response : 
-```json
+```
 {
     "endDate": String, //yyyy-mm-dd 형식의 문자열, 매일 반복이 아니면 null
     "finish": boolean,
@@ -90,7 +90,7 @@
   - url : `/todos/{todoid}`
   - method : PUT
   - request : 
-```json
+```
 {
     "endDate": String, //yyyy-mm-dd 형식의 문자열, 매일 반복이 아니면 null
     "finish": boolean,
